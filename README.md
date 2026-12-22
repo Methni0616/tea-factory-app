@@ -1,2 +1,2 @@
 # tea-factory-app
-Connect all together w
+Connect all together
